@@ -1,0 +1,46 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "url": { "type": "string" },
+      "canonicalUrl": { "type": ["string", "null"] },
+      "title": { "type": "string" },
+      "description": { "type": "string" },
+      "h1": { "type": "string" },
+      "headings": { "type": "array", "items": { "type": "string" } },
+      "markdown": { "type": "string" },
+      "chunks": { "type": "array" },
+      "chunkCount": { "type": "integer" },
+      "wordCount": { "type": "integer" },
+      "estTokens": { "type": "integer" },
+      "codeBlocks": { "type": "integer" },
+      "internalLinks": { "type": "integer" },
+      "sourceDiscovery": { "type": "string" },
+      "httpStatus": { "type": "integer" },
+      "ok": { "type": "boolean" },
+      "error": { "type": ["string", "null"] }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Crawled LLM Markdown Pages",
+      "transformation": {
+        "fields": ["title", "url", "wordCount", "estTokens", "codeBlocks", "chunkCount", "sourceDiscovery", "ok"]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "title": { "label": "Page Title", "format": "text" },
+          "url": { "label": "URL", "format": "link" },
+          "wordCount": { "label": "Words", "format": "number" },
+          "estTokens": { "label": "Est. Tokens", "format": "number" },
+          "codeBlocks": { "label": "Code Blocks", "format": "number" },
+          "chunkCount": { "label": "RAG Chunks", "format": "number" },
+          "sourceDiscovery": { "label": "Discovery", "format": "text" },
+          "ok": { "label": "OK", "format": "boolean" }
+        }
+      }
+    }
+  }
+}

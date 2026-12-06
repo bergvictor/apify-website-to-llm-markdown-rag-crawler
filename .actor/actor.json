@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "website-to-llm-markdown-rag-crawler",
+  "title": "Website & Docs to LLM Markdown RAG Crawler (Fast / llms.txt / MCP)",
+  "description": "Fast zero-browser, zero-proxy website and technical docs crawler that extracts clean LLM-ready Markdown with YAML frontmatter, token counts, and optional RAG chunks via llms.txt, sitemap.xml, and smart BFS links. Built for RAG pipelines, NotebookLM, Cursor, n8n, and AI MCP agents at $0.002/page.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "maxMemoryMbytes": 4096,
+  "defaultMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "dockerContextDir": "../",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

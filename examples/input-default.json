@@ -1,0 +1,9 @@
+{
+  "startUrls": [
+    "https://modelcontextprotocol.io/introduction"
+  ],
+  "crawlMode": "auto",
+  "maxPages": 6,
+  "includeFrontmatter": true,
+  "chunkMaxTokens": 500
+}

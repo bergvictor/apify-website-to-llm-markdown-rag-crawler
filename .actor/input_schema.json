@@ -1,0 +1,67 @@
+{
+  "title": "Website & Docs to LLM Markdown RAG Crawler Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Start URLs",
+      "type": "array",
+      "description": "One or more website or documentation URLs to crawl and convert to clean LLM-ready Markdown.",
+      "editor": "stringList",
+      "prefill": ["https://modelcontextprotocol.io/introduction"]
+    },
+    "crawlMode": {
+      "title": "Crawl discovery mode",
+      "type": "string",
+      "description": "'auto' discovers URLs from llms.txt, sitemap.xml, and internal links; 'sitemap' uses sitemap.xml/llms.txt only; 'links' uses BFS links only; 'single' converts only the listed startUrls.",
+      "editor": "select",
+      "enum": ["auto", "sitemap", "links", "single"],
+      "default": "auto"
+    },
+    "maxPages": {
+      "title": "Max pages to crawl",
+      "type": "integer",
+      "description": "Maximum total pages to extract across this run (1 to 500).",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "includePathPrefix": {
+      "title": "Restrict to path prefix (optional)",
+      "type": "string",
+      "description": "Only follow URLs whose path starts with this prefix (e.g. '/docs/' or '/blog/'). Leave empty to allow any path on the start host.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "excludePatterns": {
+      "title": "Exclude URL substrings (optional)",
+      "type": "array",
+      "description": "Skip URLs containing any of these case-insensitive substrings (e.g. '/login', '/tag/', '/search').",
+      "editor": "stringList",
+      "default": ["/login", "/signup", "/cart", "/checkout", "/wp-admin"]
+    },
+    "includeFrontmatter": {
+      "title": "Prepend YAML frontmatter",
+      "type": "boolean",
+      "description": "Include title, url, description, wordCount, and estTokens YAML metadata at the top of each Markdown document.",
+      "default": true
+    },
+    "chunkMaxTokens": {
+      "title": "RAG chunk size in tokens (0 = disabled)",
+      "type": "integer",
+      "description": "When > 0 (e.g. 500), also returns heading-aware RAG text chunks sized to this token budget.",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 8000
+    },
+    "concurrency": {
+      "title": "Concurrent requests",
+      "type": "integer",
+      "description": "Number of concurrent HTTP page fetches (1 to 20).",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 20
+    }
+  },
+  "required": ["startUrls"]
+}

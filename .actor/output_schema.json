@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Website & Docs to LLM Markdown RAG Crawler Output",
+  "description": "One structured JSON document per crawled page in the default dataset with clean LLM-ready Markdown, headings outline, token estimates, and optional RAG chunks, plus a run summary in the default key-value store.",
+  "properties": {
+    "pages": {
+      "type": "string",
+      "title": "Extracted LLM Markdown pages",
+      "description": "Dataset items containing url, title, description, h1, headings, markdown, chunks, wordCount, estTokens, codeBlocks, sourceDiscovery, and ok status.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run summary",
+      "description": "OUTPUT record with crawled, ok, failed, totalWords, and totalEstTokens metrics.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/OUTPUT"
+    }
+  }
+}
