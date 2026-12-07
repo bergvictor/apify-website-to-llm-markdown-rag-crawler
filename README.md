@@ -61,3 +61,12 @@ Connect directly to Claude Desktop, Cursor, or any MCP client:
 - **`$0.002` per crawled page** (`$2.00` per 1,000 clean LLM Markdown pages)
 - **`$0.001` Actor start fee**
 - Failed, empty, or non-HTML URLs (`ok: false`) are never charged.
+
+## More Fast Zero-Proxy Actors by vimplement
+- [Website Contact, Ad Pixel & Tech Stack Enricher](https://apify.com/vimplement/website-contact-pixel-tech-enricher) — B2B emails, phones, ad pixels & tech stack (\/1k).
+- [B2B Email Verifier: MX, SPF, DMARC & Provider Check](https://apify.com/vimplement/b2b-email-mx-smtp-deliverability-verifier) — Verify cold email lists with Google/M365/Proofpoint detection (\/1k).
+- [Norway Brreg B2B Company & CEO Registry Scraper](https://apify.com/vimplement/norway-brreg-company-lead-registry-scraper) — Official Norwegian companies, new startups & CEO roles (\/1k).
+- [Website & Docs to LLM Markdown RAG Crawler](https://apify.com/vimplement/website-to-llm-markdown-rag-crawler) — Clean llms.txt & sitemap RAG Markdown chunks (\/1k).
+- [Shopify Store Product, Price, Discount & Stock Scraper](https://apify.com/vimplement/shopify-store-product-catalog-monitor) — Fast DTC price, discount & stock monitor (\/1k).
+- [PDF & Document to Markdown](https://apify.com/vimplement/document-to-markdown) — OCR + clean document conversion.
+- [Career Site Job Scraper](https://apify.com/vimplement/career-site-jobs) — Direct ATS career page job extractor.
