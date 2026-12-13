@@ -2,6 +2,8 @@
 
 Ultra-fast, zero-browser **website and documentation crawler** that turns any docs site, knowledge base, or blog into clean, token-counted **LLM-ready Markdown** (with YAML frontmatter and optional heading-aware RAG chunks). Built for **RAG vector pipelines**, **NotebookLM**, **Cursor / Claude Projects**, **n8n / Make**, and **Model Context Protocol (MCP)** agents.
 
+> **Try our 10 free live browser checkers (zero signup):** [vimplement-tools.pages.dev](https://vimplement-tools.pages.dev) — inspect `llms.txt` / AI Search readiness and test live data tools in your browser before crawling in bulk here.
+
 ## Why use this crawler instead of a headless browser?
 - **10x faster & zero browser RAM overhead** — Pure async HTTP + semantic HTML-to-Markdown conversion crawls 25+ docs pages in seconds on 512 MB memory.
 - **Native `llms.txt` & `sitemap.xml` discovery** — Automatically reads `/llms.txt`, `/sitemap.xml` (including sitemap indexes), and falls back to same-domain BFS links.
@@ -71,4 +73,5 @@ Connect directly to Claude Desktop, Cursor, or any MCP client:
 - [Career Site Job Scraper](https://apify.com/vimplement/career-site-jobs) — Direct ATS career page job extractor.
 - [AI Search (GEO) & llms.txt Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — Audit `robots.txt` AI bots (`GPTBot`, `ClaudeBot`, `PerplexityBot`), `/llms.txt`, `sitemap.xml`, Schema.org & 0–100 GEO score (`$5/1k`).
 - [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — Zero-proxy Apple Podcasts & RSS host `<itunes:email>`, active status, sponsors, MP3 & transcripts (`$5/1k`).
-- [Free n8n Workflows & Claude/Cursor MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Copy-paste MCP server setup & 5 importable n8n JSON templates for all 9 Actors.
+- [Free n8n Workflows & Claude/Cursor MCP Configs](https://github.com/bergvictor/vimplement-mcp-toolkit) — Ready-to-import n8n workflows & MCP configs for all 14 zero-proxy Actors.
+- [10 Free Live Browser Checkers](https://vimplement-tools.pages.dev) — Zero-signup browser checkers across all vimplement data tools.

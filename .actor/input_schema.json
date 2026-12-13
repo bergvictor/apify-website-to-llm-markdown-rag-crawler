@@ -22,6 +22,7 @@
       "title": "Max pages to crawl",
       "type": "integer",
       "description": "Maximum total pages to extract across this run (1 to 500).",
+      "prefill": 6,
       "default": 25,
       "minimum": 1,
       "maximum": 500
@@ -50,6 +51,7 @@
       "title": "RAG chunk size in tokens (0 = disabled)",
       "type": "integer",
       "description": "When > 0 (e.g. 500), also returns heading-aware RAG text chunks sized to this token budget.",
+      "prefill": 500,
       "default": 0,
       "minimum": 0,
       "maximum": 8000
