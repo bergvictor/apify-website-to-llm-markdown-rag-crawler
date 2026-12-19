@@ -1,5 +1,8 @@
 # Website & Docs to LLM Markdown RAG Crawler (Fast / llms.txt / MCP)
 
+[![Watch 45s Live Demo on YouTube](https://img.youtube.com/vi/YnvHyKI09S8/maxresdefault.jpg)](https://youtu.be/YnvHyKI09S8)
+> **Watch the live walkthrough:** [Website & Docs to LLM Markdown RAG Crawler ($2/1k | llms.txt + n8n + MCP Demo)](https://youtu.be/YnvHyKI09S8)
+
 Ultra-fast, zero-browser **website and documentation crawler** that turns any docs site, knowledge base, or blog into clean, token-counted **LLM-ready Markdown** (with YAML frontmatter and optional heading-aware RAG chunks) at **`$2 / 1,000` pages** (`$0.002/page`, `$0/mo` minimum).
 
 > **Try free & compare before you automate:**
